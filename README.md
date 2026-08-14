@@ -1,3 +1,1 @@
-Added bvh
- Added multi-threading based on CPU
- Added textures
+No need for a README
